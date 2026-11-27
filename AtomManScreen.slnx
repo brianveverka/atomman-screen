@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Panel/">
+    <Project Path="src/Panel/AtomManScreen.Panel.csproj" />
+  </Folder>
+  <Folder Name="/src/Protocol/">
+    <Project Path="src/Protocol/AtomManScreen.Protocol.csproj" />
+  </Folder>
+  <Folder Name="/src/Sensors/">
+    <Project Path="src/Sensors/AtomManScreen.Sensors.csproj" />
+  </Folder>
+  <Folder Name="/src/Service/">
+    <Project Path="src/Service/AtomManScreen.Service.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/PanelProbe/PanelProbe.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AtomManScreen.Tests.csproj" />
+  </Folder>
+</Solution>

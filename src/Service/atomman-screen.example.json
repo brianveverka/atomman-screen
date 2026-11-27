@@ -1,0 +1,16 @@
+// Copy this file to atomman-screen.json beside AtomManScreen.exe and edit it.
+// Comments and trailing commas are allowed. Every setting is optional; a missing or
+// invalid one falls back to its default and the service logs one warning.
+{
+  // Tiles to send, in order. Any of: cpu, gpu, mem, disk, date, net, vol.
+  // Default: all seven in that order.
+  "tiles": ["cpu", "gpu", "mem", "disk", "date", "net", "vol"],
+
+  // Drive letter of the disk the DISK tile shows. Default: the system drive.
+  // "disk": "D",
+
+  // Name of the network adapter the NET tile shows, as in the Windows network
+  // connections list. Default: chosen automatically. A name that matches no adapter
+  // leaves the NET tile empty.
+  // "networkAdapter": "Ethernet",
+}
