@@ -122,17 +122,20 @@ Installed, measured 2026-11-27:
 - Before the install the service exe ran from a console for 6 hours 9 minutes (an earlier
   build, from before the review fixes). It logged one "Opened" and one "Unlocked" at the
   start and nothing after: the link did not drop.
-- `scripts/install.ps1` ran twice from an elevated PowerShell, once to create the service
-  and once over the running service to update it. Both ended with the service Running,
+- `scripts/install.ps1` ran from an elevated PowerShell, once to create the service and
+  then over the running service to update it. Each run ended with the service Running,
   automatic start, account LocalSystem, restart 60 seconds after a failure.
-- The Application log showed "AtomMan Screen started", "Panel link Opened: COM3" and
-  "Panel link Unlocked: COM3 unlocked on attempt 1" within two seconds of the start.
+- After the update the Application log showed "AtomMan Screen started", "Panel link
+  Opened: COM3" and "Panel link Unlocked: COM3 unlocked on attempt 1" within two seconds
+  of the service start.
 - `Get-NetTCPConnection` and `Get-NetUDPEndpoint` returned nothing for the service's
   process.
 - Read off the screen with the service feeding it: all seven tiles live, and the DISK
   tile showing a temperature, which the reader gets only when it runs elevated.
-- Not yet seen: the "AtomMan Screen stopped" event. The one stop so far was of a build
-  that did not log its own events.
+- The service then ran 4 hours 46 minutes with no event in the log, until a third install
+  updated it. That stop logged "AtomMan Screen stopped", and the new start logged
+  started, Opened and Unlocked within three seconds of the service start, again with no
+  TCP or UDP endpoints.
 
 ## How the link differs from the reference
 
